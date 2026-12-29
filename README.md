@@ -4,8 +4,8 @@
 
 AWS、Azure、GCP、OCIの通信料金を、同じ条件で試算するための単価データとプログラムです。Qiitaの記事で使った図とグラフも置いています。
 
-- 試算編：[4大クラウドの通信料金比較【試算編】構成と通信量でどこまで変わる？（Qiita）](https://qiita.com/tyskJ/items/dummy-shisan)
-- 早見表編：[4大クラウドの通信料金比較【早見表編】経路ごとの単価まとめ（Qiita）](https://qiita.com/tyskJ/items/dummy-hayamihyo)
+- 試算編：[AWS・Azure・GCP・OCIの通信料金を構成別に試算してみた（Qiita）](https://qiita.com/tyskJ/items/dummy-shisan)
+- 早見表編：[AWS・Azure・GCP・OCIの通信料金 早見表（Qiita）](https://qiita.com/tyskJ/items/dummy-hayamihyo)
 
 ![マルチAZの業務システムの月額](./_docs/images/business.png)
 
