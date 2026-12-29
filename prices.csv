@@ -41,6 +41,7 @@ Azure,egress_isp,50100,0.07,GB,送信,インターネット経由のルーティ
 Azure,egress_isp,150100,0.06,GB,送信,インターネット経由のルーティング,https://prices.azure.com/api/retail/prices,2026-12-29
 Azure,inter_az,0,0,GB,,料金APIには0.01の項目が残るが、公式文書は無料と明記,https://learn.microsoft.com/en-us/azure/reliability/availability-zones-overview,2026-12-29
 Azure,inter_region,0,0.08,GB,送信,アジア内,https://azure.microsoft.com/en-us/pricing/details/bandwidth/,2026-12-29
+Azure,inter_region_peer,0,0.09,GB,送信側と受信側の両方,グローバルVNet Peering（東日本→西日本）,https://prices.azure.com/api/retail/prices,2026-12-29
 Azure,nat_hour,0,0.045,時間,,StandardV2はゾーン冗長で同額,https://prices.azure.com/api/retail/prices,2026-12-29
 Azure,nat_gb,0,0.045,GB,送信と応答,,https://prices.azure.com/api/retail/prices,2026-12-29
 Azure,peer_same_az,0,0.01,GB,送信側と受信側の両方,,https://prices.azure.com/api/retail/prices,2026-12-29

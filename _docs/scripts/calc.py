@@ -50,10 +50,10 @@ def cdn(c, gb):  # 平均1MB/件、キャッシュミス5%。OCIは比較用に�
     if c == "GCP": d["キャッシュフィル"] = gb * .05 * p(c, "cdn_fill"); d["転送ルール"] = H * p(c, "lb_hour")
     return d
 
-def hybrid(c, gb):  # 専用線1Gbps×1、リージョン間は専用線の半分
+def hybrid(c, gb):  # 専用線1Gbps×1、リージョン間は専用線の半分。AzureはグローバルVNet Peering（送信側と受信側の両方で課金）
     port = p(c, "ded_1g_month") if c == "Azure" else H * p(c, "ded_1g_hour")
     return {"専用線ポート": port, "接続ゲートウェイ": H * p(c, "ded_gw_hour") if c == "Azure" else 0,
-            "専用線の送信": gb * p(c, "ded_gb"), "リージョン間": tier(c, "inter_region", gb / 2)}
+            "専用線の送信": gb * p(c, "ded_gb"), "リージョン間": gb / 2 * 2 * p(c, "inter_region_peer") if c == "Azure" else tier(c, "inter_region", gb / 2)}
 
 SC = [("small", "小規模Web", small, 100, 1024), ("business", "マルチAZの業務システム", business, 1 * TB, 10 * TB),
       ("peering", "複数VPC（ピアリング）", peering, 10 * TB, 50 * TB), ("hub", "複数VPC（ハブ経由）", hub, 10 * TB, 50 * TB),
