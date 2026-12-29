@@ -47,6 +47,7 @@ PYTHONPATH=_docs/scripts python3 -c "import calc; calc.report()"
 - 東京リージョン（Azureは東日本）。リージョン間は大阪（Azureは西日本）宛
 - 1か月は730時間、1TBは1,024GBとし、GBとGiBは区別しない
 - 契約割引と期間限定の無料枠は除き、常に使える無料枠は含める
+- オンプレ接続＋DRのAzureのリージョン間は、グローバルVNet Peeringの料金（送信側と受信側で各0.09ドル）で計算
 - GCPはPremium Tier
 - GCPのCDN配信には、キャッシュに当たらなかった分のロードバランサー処理料（50TBで約31ドル）を含めていない
 - OCIのCDNは公式情報で確認できなかったため、直接配信の料金で代用
