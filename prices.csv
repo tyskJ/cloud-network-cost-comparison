@@ -1,0 +1,121 @@
+﻿cloud,item,tier_from,price_usd,unit,direction,note,source_url,checked_on
+AWS,egress,0,0,GB,送信,無料枠100GBの後に段階料金が始まる,https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSDataTransfer/current/ap-northeast-1/index.json,2026-12-29
+AWS,egress,100,0.114,GB,送信,無料枠100GBの後に段階料金が始まる,https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSDataTransfer/current/ap-northeast-1/index.json,2026-12-29
+AWS,egress,10340,0.089,GB,送信,無料枠100GBの後に段階料金が始まる,https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSDataTransfer/current/ap-northeast-1/index.json,2026-12-29
+AWS,egress,51300,0.086,GB,送信,無料枠100GBの後に段階料金が始まる,https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSDataTransfer/current/ap-northeast-1/index.json,2026-12-29
+AWS,egress,153700,0.084,GB,送信,無料枠100GBの後に段階料金が始まる,https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSDataTransfer/current/ap-northeast-1/index.json,2026-12-29
+AWS,inter_az,0,0.01,GB,送信側と受信側の両方,,https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSDataTransfer/current/ap-northeast-1/index.json,2026-12-29
+AWS,inter_region,0,0.09,GB,送信,東京→大阪,https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSDataTransfer/current/ap-northeast-1/index.json,2026-12-29
+AWS,nat_hour,0,0.062,時間,,AZごとに1台で計算,https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonEC2/current/ap-northeast-1/index.csv,2026-12-29
+AWS,nat_gb,0,0.062,GB,送受信,,https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonEC2/current/ap-northeast-1/index.csv,2026-12-29
+AWS,peer_same_az,0,0,GB,,,https://docs.aws.amazon.com/vpc/latest/peering/what-is-vpc-peering.html,2026-12-29
+AWS,peer_cross_az,0,0.01,GB,送信側と受信側の両方,,https://docs.aws.amazon.com/vpc/latest/peering/what-is-vpc-peering.html,2026-12-29
+AWS,hub_attach_hour,0,0.07,時間,VPC接続ごと,,https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonVPC/current/ap-northeast-1/index.json,2026-12-29
+AWS,hub_gb,0,0.02,GB,送信側,AZ間転送料は2022年4月から無料,https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonVPC/current/ap-northeast-1/index.json,2026-12-29
+AWS,pe_hour,0,0.014,時間,AZごと,,https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonVPC/current/ap-northeast-1/index.json,2026-12-29
+AWS,pe_gb,0,0.01,GB,送受信,,https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonVPC/current/ap-northeast-1/index.json,2026-12-29
+AWS,lb_hour,0,0.0243,時間,,ALB,https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSELB/current/ap-northeast-1/index.json,2026-12-29
+AWS,lb_unit_hour,0,0.008,LCU時間,,1LCU=1GB/時,https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSELB/current/ap-northeast-1/index.json,2026-12-29
+AWS,ipv4_hour,0,0.005,時間,,,https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonVPC/current/ap-northeast-1/index.json,2026-12-29
+AWS,cdn,0,0,GB,送信,日本向け,https://aws.amazon.com/cloudfront/pricing/pay-as-you-go/,2026-12-29
+AWS,cdn,1024,0.114,GB,送信,日本向け,https://aws.amazon.com/cloudfront/pricing/pay-as-you-go/,2026-12-29
+AWS,cdn,10240,0.089,GB,送信,日本向け,https://aws.amazon.com/cloudfront/pricing/pay-as-you-go/,2026-12-29
+AWS,cdn,51200,0.086,GB,送信,日本向け,https://aws.amazon.com/cloudfront/pricing/pay-as-you-go/,2026-12-29
+AWS,cdn,153600,0.084,GB,送信,日本向け,https://aws.amazon.com/cloudfront/pricing/pay-as-you-go/,2026-12-29
+AWS,cdn_req,0,0,1万件,,HTTPS,https://aws.amazon.com/cloudfront/pricing/pay-as-you-go/,2026-12-29
+AWS,cdn_req,1000,0.012,1万件,,HTTPS,https://aws.amazon.com/cloudfront/pricing/pay-as-you-go/,2026-12-29
+AWS,cdn_flat_business,0,200,月,,50TB・1.25億件まで,https://aws.amazon.com/cloudfront/pricing/,2026-12-29
+AWS,ded_1g_hour,0,0.285,時間,,,https://aws.amazon.com/directconnect/pricing/,2026-12-29
+AWS,ded_10g_hour,0,2.142,時間,,,https://aws.amazon.com/directconnect/pricing/,2026-12-29
+AWS,ded_gb,0,0.041,GB,送信,,https://aws.amazon.com/directconnect/pricing/,2026-12-29
+AWS,vpn_hour,0,0.048,時間,接続ごと,,https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonVPC/current/ap-northeast-1/index.json,2026-12-29
+Azure,egress,0,0,GB,送信,既定の経路（Microsoft Global Network）,https://prices.azure.com/api/retail/prices,2026-12-29
+Azure,egress,100,0.12,GB,送信,既定の経路（Microsoft Global Network）,https://prices.azure.com/api/retail/prices,2026-12-29
+Azure,egress,10335,0.085,GB,送信,既定の経路（Microsoft Global Network）,https://prices.azure.com/api/retail/prices,2026-12-29
+Azure,egress,51295,0.082,GB,送信,既定の経路（Microsoft Global Network）,https://prices.azure.com/api/retail/prices,2026-12-29
+Azure,egress,153695,0.08,GB,送信,既定の経路（Microsoft Global Network）,https://prices.azure.com/api/retail/prices,2026-12-29
+Azure,egress_isp,0,0,GB,送信,インターネット経由のルーティング,https://prices.azure.com/api/retail/prices,2026-12-29
+Azure,egress_isp,100,0.11,GB,送信,インターネット経由のルーティング,https://prices.azure.com/api/retail/prices,2026-12-29
+Azure,egress_isp,10100,0.075,GB,送信,インターネット経由のルーティング,https://prices.azure.com/api/retail/prices,2026-12-29
+Azure,egress_isp,50100,0.07,GB,送信,インターネット経由のルーティング,https://prices.azure.com/api/retail/prices,2026-12-29
+Azure,egress_isp,150100,0.06,GB,送信,インターネット経由のルーティング,https://prices.azure.com/api/retail/prices,2026-12-29
+Azure,inter_az,0,0,GB,,料金APIには0.01の項目が残るが、公式文書は無料と明記,https://learn.microsoft.com/en-us/azure/reliability/availability-zones-overview,2026-12-29
+Azure,inter_region,0,0.08,GB,送信,アジア内,https://azure.microsoft.com/en-us/pricing/details/bandwidth/,2026-12-29
+Azure,nat_hour,0,0.045,時間,,StandardV2はゾーン冗長で同額,https://prices.azure.com/api/retail/prices,2026-12-29
+Azure,nat_gb,0,0.045,GB,送信と応答,,https://prices.azure.com/api/retail/prices,2026-12-29
+Azure,peer_same_az,0,0.01,GB,送信側と受信側の両方,,https://prices.azure.com/api/retail/prices,2026-12-29
+Azure,peer_cross_az,0,0.01,GB,送信側と受信側の両方,,https://prices.azure.com/api/retail/prices,2026-12-29
+Azure,hub_hour,0,0.25,時間,ハブごと,,https://prices.azure.com/api/retail/prices,2026-12-29
+Azure,hub_gb,0,0.02,GB,,別途VNet Peering料金がかかる,https://prices.azure.com/api/retail/prices,2026-12-29
+Azure,pe_hour,0,0.01,時間,,,https://prices.azure.com/api/retail/prices,2026-12-29
+Azure,pe_gb,0,0.01,GB,送受信,,https://prices.azure.com/api/retail/prices,2026-12-29
+Azure,lb_hour,0,0.29,時間,,Application Gateway Standard_v2,https://prices.azure.com/api/retail/prices,2026-12-29
+Azure,lb_unit_hour,0,0.008,容量ユニット時間,,1ユニット=2.22Mbps,https://prices.azure.com/api/retail/prices,2026-12-29
+Azure,l4lb_hour,0,0.025,時間,,Standard Load Balancer 5ルールまで,https://prices.azure.com/api/retail/prices,2026-12-29
+Azure,l4lb_gb,0,0.005,GB,,,https://prices.azure.com/api/retail/prices,2026-12-29
+Azure,ipv4_hour,0,0.005,時間,,,https://prices.azure.com/api/retail/prices,2026-12-29
+Azure,cdn,0,0.115,GB,送信,Front Door Standard Zone 2,https://prices.azure.com/api/retail/prices,2026-12-29
+Azure,cdn,10000,0.0975,GB,送信,Front Door Standard Zone 2,https://prices.azure.com/api/retail/prices,2026-12-29
+Azure,cdn,50000,0.089,GB,送信,Front Door Standard Zone 2,https://prices.azure.com/api/retail/prices,2026-12-29
+Azure,cdn,150000,0.025,GB,送信,Front Door Standard Zone 2,https://prices.azure.com/api/retail/prices,2026-12-29
+Azure,cdn_req,0,0.0108,1万件,,,https://prices.azure.com/api/retail/prices,2026-12-29
+Azure,cdn_req,25000,0.0097,1万件,,,https://prices.azure.com/api/retail/prices,2026-12-29
+Azure,cdn_month,0,35,月,,,https://prices.azure.com/api/retail/prices,2026-12-29
+Azure,ded_1g_month,0,436,月,,Standard Metered Zone 2,https://prices.azure.com/api/retail/prices,2026-12-29
+Azure,ded_10g_month,0,3400,月,,,https://prices.azure.com/api/retail/prices,2026-12-29
+Azure,ded_1g_local_month,0,1600,月,,Local 送信無料,https://prices.azure.com/api/retail/prices,2026-12-29
+Azure,ded_10g_local_month,0,6000,月,,Local 送信無料,https://prices.azure.com/api/retail/prices,2026-12-29
+Azure,ded_gw_hour,0,0.361,時間,,ErGw1AZ,https://prices.azure.com/api/retail/prices,2026-12-29
+Azure,ded_gb,0,0.05,GB,送信,,https://prices.azure.com/api/retail/prices,2026-12-29
+Azure,vpn_gw_hour,0,0.21,時間,,VpnGw1AZ。S2S 10本まで込み,https://prices.azure.com/api/retail/prices,2026-12-29
+Azure,vpn_hour,0,0.015,時間,11本目から接続ごと,,https://prices.azure.com/api/retail/prices,2026-12-29
+GCP,egress,0,0,GiB,送信,Premium Tier アジア宛,https://cloud.google.com/vpc/network-pricing,2026-12-29
+GCP,egress,1,0.12,GiB,送信,Premium Tier アジア宛,https://cloud.google.com/vpc/network-pricing,2026-12-29
+GCP,egress,1024,0.11,GiB,送信,Premium Tier アジア宛,https://cloud.google.com/vpc/network-pricing,2026-12-29
+GCP,egress,10240,0.085,GiB,送信,Premium Tier アジア宛,https://cloud.google.com/vpc/network-pricing,2026-12-29
+GCP,egress_std,0,0,GiB,送信,Standard Tier,https://cloud.google.com/vpc/network-pricing,2026-12-29
+GCP,egress_std,200,0.11,GiB,送信,Standard Tier,https://cloud.google.com/vpc/network-pricing,2026-12-29
+GCP,egress_std,10240,0.075,GiB,送信,Standard Tier,https://cloud.google.com/vpc/network-pricing,2026-12-29
+GCP,egress_std,153600,0.07,GiB,送信,Standard Tier,https://cloud.google.com/vpc/network-pricing,2026-12-29
+GCP,inter_az,0,0.01,GiB,送信側のみ,,https://cloud.google.com/vpc/network-pricing,2026-12-29
+GCP,inter_region,0,0.08,GiB,送信,アジア内,https://cloud.google.com/vpc/network-pricing,2026-12-29
+GCP,nat_vm_hour,0,0.0014,VM・時間,,32台で頭打ち,https://cloud.google.com/nat/pricing,2026-12-29
+GCP,nat_gb,0,0.045,GiB,送受信,,https://cloud.google.com/nat/pricing,2026-12-29
+GCP,peer_same_az,0,0,GiB,,,https://cloud.google.com/vpc/network-pricing,2026-12-29
+GCP,peer_cross_az,0,0.01,GiB,送信側のみ,ピアリングは通常のネットワーク料金,https://cloud.google.com/vpc/network-pricing,2026-12-29
+GCP,hub_attach_hour,0,0.1,時間,VPCスポークごと,,https://cloud.google.com/network-connectivity/pricing,2026-12-29
+GCP,hub_gb,0,0.02,GiB,送信側,ゾーン間料金との併課は公式情報で確認できず,https://cloud.google.com/network-connectivity/pricing,2026-12-29
+GCP,pe_hour,0,0.01,時間,,,https://cloud.google.com/vpc/network-pricing,2026-12-29
+GCP,pe_gb,0,0.01,GiB,受信・送信それぞれ,公開サービス宛,https://cloud.google.com/vpc/network-pricing,2026-12-29
+GCP,lb_hour,0,0.025,時間,転送ルール5個まで,,https://cloud.google.com/load-balancing/pricing,2026-12-29
+GCP,lb_gb,0,0.012,GiB,受信・送信それぞれ,,https://cloud.google.com/load-balancing/pricing,2026-12-29
+GCP,ipv4_hour,0,0.005,時間,,転送ルールに付くIPは無料,https://cloud.google.com/vpc/network-pricing,2026-12-29
+GCP,cdn,0,0.09,GiB,送信,アジア太平洋,https://cloud.google.com/cdn/pricing,2026-12-29
+GCP,cdn,10240,0.06,GiB,送信,アジア太平洋,https://cloud.google.com/cdn/pricing,2026-12-29
+GCP,cdn,153600,0.05,GiB,送信,アジア太平洋,https://cloud.google.com/cdn/pricing,2026-12-29
+GCP,cdn_fill,0,0.02,GiB,,,https://cloud.google.com/cdn/pricing,2026-12-29
+GCP,cdn_req,0,0.0075,1万件,,,https://cloud.google.com/cdn/pricing,2026-12-29
+GCP,ded_1g_hour,0,0.2778,時間,,Partner Interconnect 1Gbps,https://cloud.google.com/network-connectivity/docs/interconnect/pricing,2026-12-29
+GCP,ded_10g_hour,0,2.328,時間,,Dedicated。VLANアタッチメント0.10/時が別途,https://cloud.google.com/network-connectivity/docs/interconnect/pricing,2026-12-29
+GCP,ded_gb,0,0.042,GiB,送信,,https://cloud.google.com/network-connectivity/docs/interconnect/pricing,2026-12-29
+GCP,vpn_hour,0,0.075,時間,トンネルごと,料金例に載る東京の値,https://cloud.google.com/network-connectivity/docs/vpn/pricing,2026-12-29
+OCI,egress,0,0,GB,送信,日本を含むAPAC,https://apexapps.oracle.com/pls/apex/cetools/api/v1/products/?currencyCode=USD,2026-12-29
+OCI,egress,10240,0.025,GB,送信,日本を含むAPAC,https://apexapps.oracle.com/pls/apex/cetools/api/v1/products/?currencyCode=USD,2026-12-29
+OCI,inter_az,0,0,GB,,東京・大阪はADが1つ,https://www.oracle.com/cloud/networking/virtual-cloud-network/pricing/,2026-12-29
+OCI,inter_region,0,0,GB,送信,FAQ：一定量超過分に送信データ転送料。価格表の無料枠は10TB,https://www.oracle.com/cloud/networking/virtual-cloud-network/faq/,2026-12-29
+OCI,inter_region,10240,0.025,GB,送信,FAQ：一定量超過分に送信データ転送料。価格表の無料枠は10TB,https://www.oracle.com/cloud/networking/virtual-cloud-network/faq/,2026-12-29
+OCI,nat_hour,0,0,時間,,料金データに課金項目なし,https://apexapps.oracle.com/pls/apex/cetools/api/v1/products/?currencyCode=USD,2026-12-29
+OCI,nat_gb,0,0,GB,,料金データに課金項目なし,https://apexapps.oracle.com/pls/apex/cetools/api/v1/products/?currencyCode=USD,2026-12-29
+OCI,peer_same_az,0,0,GB,,,https://www.oracle.com/cloud/networking/virtual-cloud-network/pricing/,2026-12-29
+OCI,peer_cross_az,0,0,GB,,,https://www.oracle.com/cloud/networking/virtual-cloud-network/pricing/,2026-12-29
+OCI,hub_attach_hour,0,0,時間,,,https://www.oracle.com/cloud/networking/dynamic-routing-gateway/,2026-12-29
+OCI,hub_gb,0,0,GB,,,https://www.oracle.com/cloud/networking/dynamic-routing-gateway/,2026-12-29
+OCI,lb_hour,0,0,時間,,1台分は無料枠内,https://apexapps.oracle.com/pls/apex/cetools/api/v1/products/?currencyCode=USD,2026-12-29
+OCI,lb_hour,744,0.0113,時間,,1台分は無料枠内,https://apexapps.oracle.com/pls/apex/cetools/api/v1/products/?currencyCode=USD,2026-12-29
+OCI,lb_mbps_hour,0,0,Mbps・時間,,,https://apexapps.oracle.com/pls/apex/cetools/api/v1/products/?currencyCode=USD,2026-12-29
+OCI,lb_mbps_hour,7440,0.0001,Mbps・時間,,,https://apexapps.oracle.com/pls/apex/cetools/api/v1/products/?currencyCode=USD,2026-12-29
+OCI,ipv4_hour,0,0,時間,,料金データに課金項目なし,https://apexapps.oracle.com/pls/apex/cetools/api/v1/products/?currencyCode=USD,2026-12-29
+OCI,ded_1g_hour,0,0.2125,時間,,,https://apexapps.oracle.com/pls/apex/cetools/api/v1/products/?currencyCode=USD,2026-12-29
+OCI,ded_10g_hour,0,1.275,時間,,,https://apexapps.oracle.com/pls/apex/cetools/api/v1/products/?currencyCode=USD,2026-12-29
+OCI,ded_gb,0,0,GB,,,https://www.oracle.com/cloud/price-list/,2026-12-29
+OCI,vpn_hour,0,0,時間,,,https://www.oracle.com/cloud/price-list/,2026-12-29
